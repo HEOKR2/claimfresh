@@ -16,6 +16,16 @@ claim ──▶ source (evidence strings that must stay true)
 
 A claim is `verified`, `review-due`, `changed`, `expired`, or `unreachable` — and "unreachable" is never reported as "false".
 
+## Install as an agent skill
+
+For Claude Code, Codex, OpenCode, and other agents that read `SKILL.md`:
+
+```sh
+npx skills add HEOKR2/claimfresh --skill claimfresh
+```
+
+The skill teaches your agent to register every price, deadline, and eligibility claim it publishes, bind it to the posts/pages that repeat it, re-check the source before reuse, and draft a correction when something goes stale.
+
 ## Quick start
 
 Requires Node.js 20+. Zero dependencies.

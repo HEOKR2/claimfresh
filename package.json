@@ -36,5 +36,13 @@
     "README.md",
     "LICENSE"
   ],
-  "author": "KR2studio"
+  "author": "KR2studio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HEOKR2/claimfresh.git"
+  },
+  "homepage": "https://github.com/HEOKR2/claimfresh#readme",
+  "bugs": {
+    "url": "https://github.com/HEOKR2/claimfresh/issues"
+  }
 }
