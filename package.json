@@ -1,0 +1,40 @@
+{
+  "bin": {
+    "claimfresh": "bin/claimfresh.js",
+    "claimfresh-mcp": "bin/claimfresh-mcp.js"
+  },
+  "description": "Keep published claims fresh: bind every price, deadline, and eligibility claim to its source and everywhere you used it, then re-check before it goes stale.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": [
+    "claims",
+    "fact-check",
+    "stale-content",
+    "affiliate",
+    "maintainer-tools",
+    "mcp",
+    "github-action"
+  ],
+  "license": "MIT",
+  "name": "claimfresh",
+  "scripts": {
+    "demo": "node bin/claimfresh.js report --file examples/claims.json",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "examples",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "KR2studio"
+}

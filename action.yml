@@ -1,0 +1,24 @@
+name: Claimfresh
+description: Re-check published claims against their sources; fail when a price, deadline, or eligibility claim goes stale.
+inputs:
+  file:
+    description: Path to the claims registry JSON file
+    required: false
+    default: claims.json
+  node-version:
+    description: Node.js version to use
+    required: false
+    default: '22'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+    - name: Check claims against their sources
+      shell: bash
+      run: node "${{ github.action_path }}/bin/claimfresh.js" check --file "${{ inputs.file }}" --no-save
+    - name: Claim report
+      if: always()
+      shell: bash
+      run: node "${{ github.action_path }}/bin/claimfresh.js" report --file "${{ inputs.file }}" >> "$GITHUB_STEP_SUMMARY"

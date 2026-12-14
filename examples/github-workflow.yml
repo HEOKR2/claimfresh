@@ -1,0 +1,16 @@
+# Copy to .github/workflows/claimfresh.yml in a repo that publishes claims
+# (docs, README prices, affiliate posts). Replace OWNER with the repo owner
+# once Claimfresh is published.
+name: Claimfresh
+on:
+  schedule:
+    - cron: '42 3 * * 1' # weekly
+  workflow_dispatch:
+jobs:
+  claims:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: OWNER/claimfresh@v1
+        with:
+          file: claims.json
