@@ -31,6 +31,13 @@ The skill teaches your agent to register every price, deadline, and eligibility 
 Requires Node.js 20+. Zero dependencies.
 
 ```sh
+npx claimfresh init
+# or: npm install -g claimfresh
+```
+
+From a clone:
+
+```sh
 node bin/claimfresh.js init
 node bin/claimfresh.js add \
   --statement "Widget costs NT$709" \
